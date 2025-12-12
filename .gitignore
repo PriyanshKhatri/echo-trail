@@ -1,0 +1,25 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Visual Studio
+.vs/
+.vscode/
+.idea/
+
+# Builds
+*.apk
+*.aab
+*.exe
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep meta files
+!*.meta

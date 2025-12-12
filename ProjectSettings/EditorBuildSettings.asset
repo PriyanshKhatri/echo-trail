@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 42c70858b9e41b944bf45ccd3f63caee
+  - enabled: 1
+    path: Assets/Scenes/Cave_Floor1.unity
+    guid: f9a09a16950eb7841a3a094cf2404a76
+  m_configObjects:
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 76815c4aac472544fb4c722af7a86d39,
+      type: 2}
+    com.unity.adaptiveperformance.samsung.android.provider_settings: {fileID: 11400000,
+      guid: e93044990b3932b4eab05bd0e92d9c81, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000,
+      guid: 201a0426ffe24fc4e97cb76f1b99b969, type: 2}
