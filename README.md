@@ -1,74 +1,103 @@
-🎧 Echo Trail
-Audio-Only Game | Accessibility-First | Unity (C#) | Human Factors Engineering
+# 🎧 Echo Trail
 
-⚡TL;DR
+**Audio-Only Adventure Game | Accessibility-First Design | Unity (C#)**
 
-What it is:
+[![Unity](https://img.shields.io/badge/Unity-2021+-black.svg?style=flat&logo=unity)](https://unity.com/)
+[![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)](https://docs.microsoft.com/en-us/dotnet/csharp/)
+[![License](https://img.shields.io/badge/License-Educational-blue.svg)](LICENSE)
+
+---
+
+## ⚡ TL;DR
+
+**What it is:**  
 Echo Trail is an audio-only adventure game designed to be fully playable without visuals, using spatial audio, narration, and recovery-first interaction design.
 
-Why it matters:
+**Why it matters:**  
 Most accessibility features are added late. This project treats accessibility as the primary design constraint, resulting in clearer interaction, lower cognitive load, and better usability for all players.
 
-What I built:
-Spatial audio navigation system (direction + distance via sound)
-Narration queue to prevent audio overlap and manage priority
-HELP / REPEAT recovery commands for fail-safe gameplay
-Modular Unity architecture designed for scaling to new levels
+**What I built:**  
+- Spatial audio navigation system (direction + distance via sound)
+- Narration queue to prevent audio overlap and manage priority
+- HELP / REPEAT recovery commands for fail-safe gameplay
+- Modular Unity architecture designed for scaling to new levels
 
-Who it’s for:
+**Who it's for:**  
 Blind and low-vision players — also tested with sighted players using eyes-free gameplay.
 
-Skills demonstrated:
+**Skills demonstrated:**  
 Unity (C#), accessibility-first UX, human factors engineering, spatial audio systems, usability testing, systems thinking.
 
-Overview
-Echo Trail is an audio-first, accessibility-centered game that demonstrates how immersive gameplay can be built entirely through sound. Players navigate environments, locate objectives, and recover from errors using 3D spatial audio cues, narration, and interaction feedback—without relying on visuals or UI.
-The project applies human factors engineering principles to audio design, interaction pacing, and error recovery, making it both inclusive and engaging.
+---
 
-Why This Project Matters
-Accessibility is often treated as an enhancement. Echo Trail treats it as the core design problem.
-Fully playable by blind and low-vision users
-Designed using human factors and cognitive workload principles
-Demonstrates how inclusive design improves clarity for all users
-Built as a scalable foundation for future audio-only games
+## 📖 Overview
 
-Key Features
-🎧 Spatial Audio Navigation
+Echo Trail is an **audio-first, accessibility-centered game** that demonstrates how immersive gameplay can be built entirely through sound. Players navigate environments, locate objectives, and recover from errors using 3D spatial audio cues, narration, and interaction feedback—without relying on visuals or UI.
+
+The project applies **human factors engineering principles** to audio design, interaction pacing, and error recovery, making it both inclusive and engaging.
+
+---
+
+## 🎯 Why This Project Matters
+
+Accessibility is often treated as an enhancement. **Echo Trail treats it as the core design problem.**
+
+- ✅ Fully playable by blind and low-vision users
+- ✅ Designed using human factors and cognitive workload principles
+- ✅ Demonstrates how inclusive design improves clarity for all users
+- ✅ Built as a scalable foundation for future audio-only games
+
+---
+
+## ✨ Key Features
+
+### 🎧 Spatial Audio Navigation
 Direction and distance conveyed through 3D sound cues
 
-🔁 Recovery-First Interaction Design
+### 🔁 Recovery-First Interaction Design
 HELP / REPEAT commands allow re-orientation without penalty
 
-🧠 Low Cognitive Load Design
+### 🧠 Low Cognitive Load Design
 Audio hierarchy, pacing, and redundancy reduce confusion
 
-♿ Accessibility-First Architecture
+### ♿ Accessibility-First Architecture
 No dependency on visual UI or text
 
-🧩 Modular & Scalable Structure
+### 🧩 Modular & Scalable Structure
 Level 1 serves as a reference implementation
 
-Tech Stack
-Engine: Unity
-Language: C#
-Audio: Unity Spatial Audio, AudioSources, custom narration queue
-Version Control: Git & GitHub
+---
 
-Architecture Highlights
+## 🛠️ Tech Stack
 
-Narration Queue System
+| Component | Technology |
+|-----------|------------|
+| **Engine** | Unity |
+| **Language** | C# |
+| **Audio** | Unity Spatial Audio, AudioSources, custom narration queue |
+| **Version Control** | Git & GitHub |
+
+---
+
+## 🏗️ Architecture Highlights
+
+### Narration Queue System
 Prevents overlapping audio and manages priority between narration, hints, and effects
 
-Room & Interaction Controllers
+### Room & Interaction Controllers
 Modular scripts for environment logic and feedback
 
-Audio Cue Grammar
+### Audio Cue Grammar
 Consistent patterns for direction, distance, and interaction feedback
 
-Fail-Safe Design
+### Fail-Safe Design
 Players are never blocked by missed information
 
-Project Structure
+---
+
+## 📁 Project Structure
+
+```
 EchoTrail/
 │
 ├── Assets/
@@ -86,50 +115,76 @@ EchoTrail/
 ├── ProjectSettings/
 ├── Packages/
 └── README.md
+```
 
-Usability Testing
+---
 
-Participants
-Blind / low-vision user
-Sighted user (eyes-free play)
+## 🧪 Usability Testing
 
-Evaluated
-Spatial audio clarity (direction + distance)
-Navigation accuracy
-Recovery flows (HELP / REPEAT)
-Comfort, safety, and enjoyment
+### Participants
+- Blind / low-vision user
+- Sighted user (eyes-free play)
 
-Key Outcomes
-Recovery commands significantly reduced frustration
-Audio hierarchy improved confidence and learnability
-Onboarding was effective within ~1 minute
+### Evaluated
+- Spatial audio clarity (direction + distance)
+- Navigation accuracy
+- Recovery flows (HELP / REPEAT)
+- Comfort, safety, and enjoyment
 
-Skills Demonstrated
-Accessibility-first interaction design
-Unity game development (C#)
-Spatial audio systems
-Human factors & usability testing
-Cognitive workload management
-Rapid prototyping and iteration
+### Key Outcomes
+- ✅ Recovery commands significantly reduced frustration
+- ✅ Audio hierarchy improved confidence and learnability
+- ✅ Onboarding was effective within ~1 minute
 
-Lessons Learned
-Accessibility constraints lead to stronger design decisions
-Audio systems require stricter control than visual UI
-Recovery mechanisms are essential in inclusive systems
-Small timing and volume changes can greatly affect usability
+---
 
-Future Development
-Expanded environments and soundscapes
-Customizable audio settings (pace, verbosity, comfort)
-Larger usability studies with blind and low-vision users
-Extraction into a reusable Audio-Only Game Framework
+## 💡 Skills Demonstrated
 
-Academic Context
-Developed for a graduate-level Human Factors Engineering course at Tufts University.
+- Accessibility-first interaction design
+- Unity game development (C#)
+- Spatial audio systems
+- Human factors & usability testing
+- Cognitive workload management
+- Rapid prototyping and iteration
 
-License
+---
+
+## 📚 Lessons Learned
+
+- Accessibility constraints lead to stronger design decisions
+- Audio systems require stricter control than visual UI
+- Recovery mechanisms are essential in inclusive systems
+- Small timing and volume changes can greatly affect usability
+
+---
+
+## 🚀 Future Development
+
+- [ ] Expanded environments and soundscapes
+- [ ] Customizable audio settings (pace, verbosity, comfort)
+- [ ] Larger usability studies with blind and low-vision users
+- [ ] Extraction into a reusable Audio-Only Game Framework
+
+---
+
+## 🎓 Academic Context
+
+Developed for a graduate-level **Human Factors Engineering** course at **Tufts University**.
+
+---
+
+## 📄 License
+
 Educational and portfolio use.
 
-👋 About Me
+---
+
+## 👋 About Me
+
 Human Factors Engineering graduate student focused on accessible systems, interaction design, and applied UX engineering.
-LinkedId - www.linkedin.com/in/priyansh-khatri-3262691a7
+
+**LinkedIn:** [www.linkedin.com/in/priyansh-khatri-3262691a7](https://www.linkedin.com/in/priyansh-khatri-3262691a7)
+
+---
+
+⭐ **If you found this project interesting, please consider starring the repository!**
