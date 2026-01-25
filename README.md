@@ -8,6 +8,21 @@
 
 ---
 
+## Run the Game (APK)
+
+You can play the game directly on an Android device using the provided APK file.
+Steps to Run the APK
+1. Download the APK from the repository:
+2. Go to the Releases section or open the apk/ folder in the repo.
+3. Transfer the APK to your Android device (or download it directly on the device).
+4. On your Android device:
+	Go to Settings → Security
+	Enable Install unknown apps (or Allow from this source).
+5. Tap the APK file and install it.
+6. Launch the game from your app drawer and start playing 🎮
+
+⚠️ Note: This APK is safe and intended for educational/demo purposes only.
+
 ## ⚡ TL;DR
 
 **What it is:**  
